@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>内裤美女_内衣模特穿搭指南_女性居家内衣品牌</title>
+<meta name="description" content="内裤美女主题品牌官网，聚焦女性内衣模特形象、舒适内裤穿搭指南与居家内衣选购建议，提供面料解析、尺码推荐与品牌故事。">
+<meta name="keywords" content="内裤美女,内衣模特,女性内裤,舒适内衣,内衣穿搭指南">
+<meta name="theme-color" content="#B85C6E">
+<meta property="og:title" content="内裤美女_内衣模特穿搭指南_女性居家内衣品牌">
+<meta property="og:description" content="聚焦女性内衣模特形象与舒适内裤穿搭，解析面料、尺码与居家内衣选购建议。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#B85C6E;
+  --brand-dark:#8E3F51;
+  --brand-soft:#F6E4E8;
+  --ink:#2A2226;
+  --ink-soft:#5C4F55;
+  --bg:#FBF7F8;
+  --card:#FFFFFF;
+  --line:#EADDE0;
+  --accent:#3E7C74;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(142,63,81,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#D98C9C);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(184,92,110,.35);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-dark);font-size:1.1rem;line-height:1;
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .nav.open{max-height:60vh}
+  .nav ul{flex-direction:column;padding:.5rem 1.2rem 1rem;gap:.2rem}
+  .nav a{padding:.7rem .6rem;border-radius:10px}
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#8E3F51 0%,#B85C6E 45%,#C97C8C 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1596755223756-2d0f3b6e80d0?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.18;
+}
+.hero-inner{position:relative;z-index:1;display:grid;gap:2rem;padding:clamp(2.6rem,6vw,5rem) 0;grid-template-columns:1.15fr .85fr;align-items:center}
+@media (max-width:900px){.hero-inner{grid-template-columns:1fr;padding:2.2rem 0 2.6rem}}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero p{margin:0 0 1.6rem;opacity:.94;max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.6rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 22px rgba(0,0,0,.16)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.22)}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:22px;padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .6rem}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.9rem;opacity:.95}
+.hero-card li{margin-bottom:.35rem}
+
+/* Sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.45rem,2.6vw,2rem);margin:0 0 .6rem;position:relative;padding-left:.9rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.35em;bottom:.35em;width:5px;border-radius:4px;
+  background:linear-gradient(var(--brand),#D98C9C);
+}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.75rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.4rem;
+}
+.alt{background:linear-gradient(180deg,#fff,#FDF4F6)}
+
+/* Grid cards */
+.grid{display:grid;gap:1.4rem}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:980px){.cols-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.cols-3,.cols-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#E3C6CE}
+.card-media{position:relative;aspect-ratio:4/3;overflow:hidden;background:#F2E6E9}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.5px;
+  color:var(--brand-dark);background:var(--brand-soft);padding:.18rem .6rem;border-radius:999px;
+}
+.meta-row{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;font-size:.82rem;color:#8A7A80}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.28rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.2rem .65rem;color:var(--ink-soft);
+  font-size:.8rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(184,92,110,.28)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);
+  border-radius:999px;background:#fff;padding:.3rem .4rem .3rem 1rem;min-width:220px;
+}
+.search-box input{border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;width:100%;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .85rem;font-size:.82rem}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Split article */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+@media (max-width:900px){.split{grid-template-columns:1fr;gap:1.6rem}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h3{font-size:1.25rem;margin:1.2rem 0 .5rem}
+.split p{color:var(--ink-soft);margin:0 0 .8rem}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.feature-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;color:var(--ink-soft)}
+.feature-list li::before{content:"✓";font-weight:800;color:var(--accent);line-height:1.6}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1rem;text-align:center;transition:transform .25s,box-shadow .25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#E3C6CE;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#3E7C74,#5AA096);color:#fff;border-radius:24px;
+  padding:clamp(1.8rem,4vw,3rem);text-align:center;
+}
+.cta-band h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .7rem}
+.cta-band p{margin:0 auto 1.4rem;max-width:62ch;opacity:.95}
+
+/* Footer */
+footer{background:#2A2226;color:#E9DDE0;padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+footer p,footer li{font-size:.88rem;line-height:1.9;color:#C9B9BE}
+footer ul{list-style:none;padding:0;margin:0}
+footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#A8959B;
+}
+
+/* Floating actions */
+.float-actions{position:fixed;right:1rem;bottom:1.2rem;z-index:70;display:flex;flex-direction:column;gap:.55rem}
+.fab{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1rem;box-shadow:var(--shadow);transition:transform .2s,background .2s,color .2s;
+}
+.fab:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:90;
+  background:#2A2226;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(42,34,38,.55);z-index:100;
+  display:none;place-items:center;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;padding:1.6rem;width:min(100%,480px);
+  box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{color:var(--ink-soft);font-size:.93rem;margin:0 0 1rem}
+.modal .row{display:flex;gap:.7rem;flex-wrap:wrap}
+.modal-close{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.55rem 1.4rem;font-weight:600}
+.modal-cancel{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.55rem 1.4rem;color:var(--ink-soft)}
+
+/* Utils */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.note{font-size:.85rem;color:#8A7A80}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="内裤美女 首页">
+      <span class="logo-mark" aria-hidden="true">内</span>
+      内裤美女
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#looks">模特穿搭</a></li>
+        <li><a href="#fabric">面料解析</a></li>
+        <li><a href="#size">尺码指南</a></li>
+        <li><a href="#journal">内衣资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#FFE6EC">FEMALE LOUNGEWEAR &amp; BRIEFS</span>
+        <h1 id="heroTitle">内裤美女：以舒适与自信为起点的女性内衣表达</h1>
+        <p>内裤美女并非关于凝视，而是关于自我照顾。我们邀请不同身形的内衣模特，用真实的日常镜头记录贴身衣物的触感、剪裁与情绪，让每一次选择都建立在面料、尺码与生活方式之上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#looks">查看模特穿搭</a>
+          <a class="btn btn-ghost" href="#fabric">了解面料与工艺</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="品牌要点">
+        <h2>本期精选要点</h2>
+        <ul>
+          <li>内衣模特真实身形展示，覆盖 XS 至 4XL</li>
+          <li>棉氨、莫代尔、凉感冰丝三大主面料线</li>
+          <li>无痕剪裁与高腰包裹两条核心版型</li>
+          <li>每件贴身衣物附独立质检编号</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Story</span>
+        <h2 id="storyTitle">品牌故事：让贴身的舒适被认真对待</h2>
+        <p>内裤美女品牌成立于女性居家生活方式兴起的年份，我们相信贴身衣物是皮肤之外的第一层环境。品牌从一条基础中腰纯棉内裤开始，逐步扩展到无痕、凉感与高腰包裹系列。</p>
+      </div>
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=900&q=70" alt="女性内衣模特在柔和自然光下展示浅色内裤与居家服饰">
+          <p class="note">拍摄现场：自然光布景下的内衣模特试穿记录，不经修图保留真实身形。</p>
+        </div>
+        <div>
+          <h3>从一条内裤开始的长期主义</h3>
+          <p>我们与女性内衣设计师一同制定了三条底线：不以外形焦虑制造消费，不用不透气的复合面料，不把内衣模特当作单一的审美模板。品牌至今保留着最初的工作室，每一季新品都会先由内部团队试穿四周，再进入公开售卖。</p>
+          <p>内裤美女的产品线覆盖日常通勤、居家休息与运动恢复三种场景。设计团队把内裤分为腰部、臀部、裆部三个受力区域分别打版，通过不同弹性的拼接减少缝隙摩擦，这也是许多长期穿着的用户反复回购的原因。</p>
+          <ul class="feature-list">
+            <li>贴身衣物均通过皮肤接触类安全标准检测</li>
+            <li>模特试穿周期不少于四周，记录起球与松弛变化</li>
+            <li>包装内附尺码对照卡与清洗说明，减少退换困扰</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="alt" aria-label="品牌数据">
+    <div class="wrap stats">
+      <div class="stat"><strong>12</strong><span>位合作内衣模特</span></div>
+      <div class="stat"><strong>36</strong><span>个在售内裤版型</span></div>
+      <div class="stat"><strong>4XL</strong><span>最大尺码覆盖</span></div>
+      <div class="stat"><strong>98.2%</strong><span>回购用户满意度</span></div>
+    </div>
+  </section>
+
+  <!-- LOOKS -->
+  <section id="looks" aria-labelledby="looksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Model Looks</span>
+        <h2 id="looksTitle">模特穿搭：不同身形的贴身衣物日常</h2>
+        <p>由内衣模特亲身演示的内裤穿搭，按版型与场景分类。可以直接点击标签筛选，也可以搜索关键词查看对应的款式与搭配建议。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="穿搭筛选与搜索">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="无痕" type="button">无痕</button>
+        <button class="chip" data-tag="高腰" type="button">高腰</button>
+        <button class="chip" data-tag="纯棉" type="button">纯棉</button>
+        <button class="chip" data-tag="居家" type="button">居家</button>
+        <div class="search-box">
+          <label class="sr-only" for="lookSearch">搜索穿搭内容</label>
+          <input id="lookSearch" type="search" placeholder="搜索版型或场景，如 高腰" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid cols-3" id="lookGrid">
+        <article class="card" data-tag="无痕 居家" data-title="无痕中腰内裤">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=700&q=70" alt="内衣模特展示无痕中腰内裤搭配浅色居家上衣" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">无痕 · 居家</span>
+            <h3>无痕中腰版：通勤裤装下的平整线条</h3>
+            <p>模特用浅色西装裤做测试，侧缝压平后不显轮廓。适合长时间坐姿办公，腰头不移位。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-count="248" aria-label="为无痕中腰版点赞">♡ <span>248</span></button>
+              <span>阅读 3 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="高腰" data-title="高腰包裹内裤">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=70" alt="女性模特穿着高腰包裹内裤展示腰腹包裹效果" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">高腰</span>
+            <h3>高腰包裹版：给腰腹多一层温和支撑</h3>
+            <p>腰头上移至肚脐上方，避免卷边。模特在经期和久坐时穿着，反馈包裹感稳定但不紧绷。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-count="376" aria-label="为高腰包裹版点赞">♡ <span>376</span></button>
+              <span>阅读 4 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纯棉 居家" data-title="纯棉中腰三角">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=70" alt="纯棉内裤在柔和光线下展示的棉质纹理特写" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">纯棉 · 居家</span>
+            <h3>纯棉中腰三角：透气是最高级的舒适</h3>
+            <p>选用精梳棉与少量氨纶混纺，柔软且有回弹。模特连续穿着七天后仍有良好弹性。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-count="512" aria-label="为纯棉中腰三角点赞">♡ <span>512</span></button>
+              <span>阅读 3 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="无痕" data-title="无痕三角低腰">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1583224964978-2257b960c3d3?auto=format&fit=crop&w=700&q=70" alt="内衣模特侧身展示低腰无痕三角内裤的剪裁" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">无痕</span>
+            <h3>无痕低腰版：轻薄裤装的搭档</h3>
+            <p>边缘采用激光切割工艺，减少缝线堆积。模特搭配薄裙演示，裙摆下看不出痕迹。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-count="189" aria-label="为无痕低腰版点赞">♡ <span>189</span></button>
+              <span>阅读 2 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="高腰 居家" data-title="高腰棉感内裤">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=700&q=70" alt="女性模特居家穿着高腰棉感内裤，画面温暖柔和" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">高腰 · 居家</span>
+            <h3>高腰棉感版：居家时间的松弛感</h3>
+            <p>裤腿开口略宽，减少大腿根部摩擦。模特在居家阅读场景中展示了它的活动自由度。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-count="301" aria-label="为高腰棉感版点赞">♡ <span>301</span></button>
+              <span>阅读 3 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纯棉" data-title="纯棉平角内裤">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1597484661643-2f5fef640dd1?auto=format&fit=crop&w=700&q=70" alt="模特展示纯棉平角内裤的包臀长度与宽松裤腿" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">纯棉</span>
+            <h3>纯棉平角版：运动与睡眠都能兼顾</h3>
+            <p>包臀长度比三角更长，坐卧时不会上移。模特在低强度拉伸后反馈腰部无勒痕。</p>
+            <div class="meta-row">
+              <button class="like-btn" type="button" data-count="274" aria-label="为纯棉平角版点赞">♡ <span>274</span></button>
+              <span>阅读 3 分钟</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的穿搭内容，换一个关键词试试，例如“高腰”或“纯棉”。</p>
+    </div>
+  </section>
+
+  <!-- FABRIC -->
+  <section id="fabric" class="alt" aria-labelledby="fabricTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Fabric Guide</span>
+        <h2 id="fabricTitle">面料解析：贴身衣物为什么值得挑剔</h2>
+        <p>内裤美女的面料研发以体感为先。不同成分决定了吸湿速度、回弹力与闷热程度，也决定了一件内裤能陪伴多久。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=700&q=70" alt="精梳棉面料近景，可见细密均匀的棉纤维纹理" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">棉氨混纺</span>
+            <h3>吸湿透气，适合全天穿着</h3>
+            <p>精梳棉去除短纤维后触感更细腻，配合少量氨纶提供基础回弹。裆部内衬采用双层结构，保持干爽。适合日常通勤与居家时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1617421373290-c06a1c26a3a3?auto=format&fit=crop&w=700&q=70" alt="莫代尔面料垂坠感展示，表面光滑带有柔光" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">莫代尔</span>
+            <h3>顺滑凉感，贴合身形</h3>
+            <p>源自植物纤维的再生纤维素面料，垂坠感强、表面光滑。用于无痕系列时几乎感受不到接缝，适合搭配贴身裙装与薄裤。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1608222351212-18fe0ec7b13b?auto=format&fit=crop&w=700&q=70" alt="凉感冰丝面料特写，色调偏冷呈现细腻光泽" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">凉感纤维</span>
+            <h3>闷热季节的降温选择</h3>
+            <p>高导热纤维快速导走体表热量，触感偏凉。模特在夏季户外活动后试用，反馈闷热感明显下降，建议与纯棉款交替轮换。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIZE -->
+  <section id="size" aria-labelledby="sizeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Size &amp; Care</span>
+        <h2 id="sizeTitle">尺码指南：量三处，选对内裤不踩坑</h2>
+        <p>很多退换源于尺码判断。内衣模特试穿数据显示，腰围与臀围的组合比单一身高更重要，建议用软尺贴着身体测量后对照下表。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>三步确定尺码</h3>
+          <p>第一步测量自然腰围，即身体最细处；第二步测量臀围最宽处；第三步确认大腿根部围度，用于判断裤腿是否过紧。三项数据里最容易出错的是臀围，若臀围落在两个尺码之间，建议选择偏大的那一档。</p>
+          <p>高腰款需要额外参考腰腹围，因为包裹高度上移后，受力点与中腰款不同。如果平时站坐时间各半，可优先考虑面料回弹更好的棉氨混纺款。</p>
+          <ul class="feature-list">
+            <li>腰围与臀围按偏大值取尺码，裤腿松量更舒适</li>
+            <li>肤感偏敏感者建议选浅色系无染色工艺款</li>
+            <li>手洗或装入洗衣袋机洗，避免与拉链衣物同洗</li>
+            <li>建议每 6 至 8 个月整体更换一批日常内裤</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="女性模特在明亮的室内测量腰围，展示尺码测量方法" loading="lazy">
+          <p class="note">测量示意：软尺保持水平，不收紧也不悬空。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" class="alt" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="journalTitle">内衣资讯：模特、面料与日常选择</h2>
+        <p>内裤美女编辑部持续记录贴身衣物相关的趋势与观察，内容来自试穿数据、面料实验室记录以及用户回访。</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="女性内衣模特在摄影棚内进行服装拍摄工作" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">人物访谈</span>
+            <h3>内衣模特的试穿工作记录</h3>
+            <p>一位合作三年的内衣模特分享了她的试穿笔记：最看重的不是外形，而是腰部是否有勒感、裤腿是否随走动上卷。她说，一条普通内裤在镜头前需要呈现“穿着之后想继续穿”的状态，这决定了模特对版型的判断是否可信。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=70" alt="女子在居家环境中整理衣物，展示内衣收纳场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">生活方式</span>
+            <h3>内衣收纳与清洗的实用细节</h3>
+            <p>贴身衣物的寿命与收纳方式有关。编辑部整理出三条经验：折叠时不要长期压折弹力腰头；洗完阴干而非暴晒；同色系分开放置。看似琐碎，却能明显减少腰头变形与纤维老化的问题。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1596755223756-2d0f3b6e80d0?auto=format&fit=crop&w=800&q=70" alt="柔和色调的内衣陈列架，展示当季内裤配色系列" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">新品观察</span>
+            <h3>本季配色与版型的搭配逻辑</h3>
+            <p>本季内裤配色以低饱和的雾粉、灰绿与燕麦色为主，方便与浅色外搭协调。版型方面，中腰无痕与高腰棉感构成两个主推方向，分别对应轻薄裤装和居家穿着需求。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=70" alt="纺织品检测工作台，展示面料与质检记录表" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">面料实验室</span>
+            <h3>回弹测试与日常耐穿度</h3>
+            <p>新品上市前会经过多轮水洗测试，记录腰头回弹率与裤腿开口变化。测试结果显示，含氨纶比例适中的面料在反复洗穿后形变更小，也因此被设为内裤美女产品的常用配方。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于内裤美女产品的尺码、面料与护理，以下是最常被问到的几组问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>内裤美女的尺码是否偏小？</summary>
+          <p>整体按标准尺码制作，腰围带一定弹性。若臀围处于两个尺码之间，建议选择偏大的一档，尤其是高腰包裹款，避免久坐时上移。</p>
+        </details>
+        <details>
+          <summary>无痕款会不会不透气？</summary>
+          <p>无痕系列主要使用莫代尔与凉感纤维，裆部仍保留双层结构。整体透气性满足日常穿着，若长时间户外或出汗较多，可与纯棉款交替。</p>
+        </details>
+        <details>
+          <summary>内衣模特的展示照片是否经过修图？</summary>
+          <p>展示图保留真实身形与自然肤色，只做基础的光线调整。品牌希望模特呈现可参照的穿着效果，而不是经过强处理的躯干轮廓。</p>
+        </details>
+        <details>
+          <summary>新买的内裤需要先洗吗？</summary>
+          <p>建议首次穿着前用清水与温和洗涤剂单独手洗，晾干后再穿。贴身衣物在生产和包装环节会有少量浮毛与整理剂残留，清洗后更安心。</p>
+        </details>
+        <details>
+          <summary>内裤多久需要更换？</summary>
+          <p>日常内裤建议每 6 至 8 个月整体更换一批。若出现腰头松弛、面料变薄透或裆部发硬，即使没有破损也应提前更换。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">把贴合与舒展，留给每一个普通日子</h2>
+        <p>从一条尺码合适的内裤开始，重新认识自己的身形与需要。留下邮箱，接收内裤美女的新品试穿邀请与面料更新通知。</p>
+        <form id="subscribeForm" style="display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;">
+          <label class="sr-only" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" required placeholder="输入你的邮箱" autocomplete="email"
+                 style="padding:.72rem 1.1rem;border-radius:999px;border:0;min-width:240px;font:inherit;font-size:.92rem;color:#2A2226;outline:none">
+          <button class="btn btn-primary" type="submit" style="cursor:pointer;border:0">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>内裤美女</h4>
+        <p>专注贴身舒适与真实展示的女性内衣品牌。以面料、尺码与日常护理为核心，与内衣模特一同记录可信赖的穿着体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#looks">模特穿搭</a></li>
+          <li><a href="#fabric">面料解析</a></li>
+          <li><a href="#size">尺码指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容专题</h4>
+        <ul>
+          <li><a href="#looks">无痕内裤</a></li>
+          <li><a href="#looks">高腰内裤</a></li>
+          <li><a href="#looks">纯棉内裤</a></li>
+          <li><a href="#journal">内衣资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#size">尺码测量</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 内裤美女 · 女性贴身衣物品牌</span>
+      <span>页面内容为品牌展示与生活方式分享</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-actions">
+  <button class="fab" id="copyLink" type="button" aria-label="复制本页链接" title="复制链接">🔗</button>
+  <button class="fab" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">感谢你的关注</h3>
+    <p id="modalText">订阅信息已记录，新品试穿与面料更新将通过邮件送达。</p>
+    <div class="row">
+      <button class="modal-close" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"内裤美女",
+  "description":"内裤美女是专注女性贴身内衣的品牌，以内衣模特真实展示、面料解析与尺码指南为核心内容。",
+  "url":"https://www.neikumeinv.example/",
+  "foundingDate":"2016",
+  "areaServed":"CN",
+  "keywords":"内裤美女,内衣模特,女性内裤,舒适内衣",
+  "makesOffer":{
+    "@type":"Offer",
+    "itemOffered":{
+      "@type":"Product",
+      "name":"女性舒适内裤系列",
+      "category":"贴身衣物"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"内裤美女",
+  "url":"https://www.neikumeinv.example/",
+  "inLanguage":"zh-CN",
+  "description":"内裤美女品牌官网，提供内衣模特穿搭、内裤面料解析、尺码指南与内衣资讯。"
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+    });
+  });
+
+  // 筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#lookGrid .card'));
+  var searchInput=document.getElementById('lookSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tag')||'';
+      var title=(card.getAttribute('data-title')||'')+' '+(card.textContent||'');
+      var okTag=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var okKw=(!kw)||title.toLowerCase().indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      card.style.display=show?'':'none';
+      if(show){shown++;}
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast(searchInput.value.trim()?('已筛选：“'+searchInput.value.trim()+'”'):'已显示全部穿搭');
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count')||'0',10);
+      var liked=btn.classList.toggle('liked');
+      n=liked?n+1:n-1;
+      btn.setAttribute('data-count',String(n));
+      span.textContent=n;
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  // 回到顶部
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 订阅弹窗
+  var mask=document.getElementById('modalMask');
+  var subForm=document.getElementById('subscribeForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('emailInput').value.trim();
+    if(!email){return;}
+    document.getElementById('modalText').textContent='订阅信息已记录，新品试穿与面料更新将通过 '+email+' 送达。';
+    mask.classList.add('show');
+    subForm.reset();
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click',function(e){
+    if(e.target===mask){mask.classList.remove('show');}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){mask.classList.remove('show');}
+  });
+})();
+</script>
+</body>
+</html>
